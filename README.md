@@ -1,2 +1,3 @@
-# awi-187
-my name and email
+# Jinpeng Wu
+
+Email: jinpengwu@mail.ustc.edu.cn
